@@ -1,6 +1,6 @@
 {
-  "id": "ardisfoxxs-lewd-pf2e",
-  "title": "ArdisFoxx's Lewd Roleplaying (AFLR)",
+  "id": "ardisfoxxs-lewd-rpg",
+  "title": "ArdisFoxx's Lewd RPG (AFLR)",
   "description": "A complete adult-content (18+) expansion for Pathfinder 2e on Foundry VTT: an Arousal / Horny / Denied system with Edge automation and cumflation, a live multi-pairing H Scene tracker with five card themes, a levelled kink system with automated effects, 80+ adult magic items, custom conditions, 70+ actions and spells, lewd monsters, Session Zero lewd-level calibration, optional voice and ambient-SFX audio (via the AFLR Soundpack module), and Lovense toy integration. Audio (via the AFLR Soundpack): OpenNSFW Sound Pack, licensed under CC BY 4.0 - always credited as an SFX pack; please contact @OpenNSFWSP rather than individual contributors. Full contributor credits ship with the AFLR Soundpack.",
   "version": "#{VERSION}#",
   "compatibility": {
@@ -72,9 +72,9 @@
       "path": "languages/en.json"
     }
   ],
-  "url": "https://github.com/ArdisFoxx/ardisfoxxs-lewd-pf2e",
-  "manifest": "https://github.com/ArdisFoxx/ardisfoxxs-lewd-pf2e/releases/latest/download/module.json",
-  "download": "https://github.com/ArdisFoxx/ardisfoxxs-lewd-pf2e/releases/download/#{VERSION}#/module.zip",
+  "url": "#{URL}#",
+  "manifest": "#{MANIFEST}#",
+  "download": "#{DOWNLOAD}#",
   "packs": [
     {
       "name": "aflp-lewd-items",
