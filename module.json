@@ -1,0 +1,197 @@
+{
+  "id": "ardisfoxxs-lewd-pf2e",
+  "title": "ArdisFoxx's Lewd Roleplaying (AFLR)",
+  "description": "A complete adult-content (18+) expansion for Pathfinder 2e on Foundry VTT: an Arousal / Horny / Denied system with Edge automation and cumflation, a live multi-pairing H Scene tracker with five card themes, a levelled kink system with automated effects, 80+ adult magic items, custom conditions, 70+ actions and spells, lewd monsters, Session Zero lewd-level calibration, optional voice and ambient-SFX audio (via the AFLR Soundpack module), and Lovense toy integration. Audio (via the AFLR Soundpack): OpenNSFW Sound Pack, licensed under CC BY 4.0 - always credited as an SFX pack; please contact @OpenNSFWSP rather than individual contributors. Full contributor credits ship with the AFLR Soundpack.",
+  "version": "#{VERSION}#",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "ArdisFoxx",
+      "email": "Ardisfoxxart@gmail.com",
+      "url": "https://ardisfoxxart.carrd.co/",
+      "discord": "ardisfoxxart",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.10.1",
+          "verified": "7.12.2"
+        }
+      },
+      {
+        "id": "dnd5e",
+        "type": "system"
+      },
+      {
+        "id": "daggerheart",
+        "type": "system"
+      }
+    ],
+    "requires": [
+      {
+        "id": "socketlib",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/manuelVo/foundryvtt-socketlib/master/module.json"
+      }
+    ],
+    "recommends": [
+      {
+        "id": "aflr-soundpack-lite",
+        "type": "module",
+        "manifest": "https://github.com/ArdisFoxx/aflr-soundpack-lite/releases/latest/download/module.json",
+        "reason": "Recommended free audio pack: a curated, lightweight set of voice profiles and ambient SFX that powers AFLP's Voice and Ambient SFX features. One-click install. Prefer the complete library? Install the full AFLR Soundpack instead and AFLP uses it automatically when present."
+      }
+    ]
+  },
+  "scripts": [
+    "scripts/aflp/index.js",
+    "scripts/aflp/ui/prose.js",
+    "scripts/aflp/ui/aflp-welcome.js",
+    "scripts/aflp/ui/aflp-lovense.js"
+  ],
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "socket": true,
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "url": "https://github.com/ArdisFoxx/ardisfoxxs-lewd-pf2e",
+  "manifest": "https://github.com/ArdisFoxx/ardisfoxxs-lewd-pf2e/releases/latest/download/module.json",
+  "download": "https://github.com/ArdisFoxx/ardisfoxxs-lewd-pf2e/releases/download/#{VERSION}#/module.zip",
+  "packs": [
+    {
+      "name": "aflp-lewd-items",
+      "label": "AFLR PF2e Items",
+      "path": "packs/aflp-lewd-items",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflp-lewd-actors",
+      "label": "AFLR PF2e Actors",
+      "path": "packs/aflp-lewd-actors",
+      "type": "Actor",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflp-lewd-journals",
+      "label": "AFLR Journals",
+      "path": "packs/aflp-lewd-journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflp-lewd-macros",
+      "label": "AFLR Macros",
+      "path": "packs/aflp-lewd-macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflr-dh-items",
+      "label": "AFLR Daggerheart Items",
+      "path": "packs/aflr-dh-items",
+      "type": "Item",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflr-dh-actors",
+      "label": "AFLR Daggerheart Actors",
+      "path": "packs/aflr-dh-actors",
+      "type": "Actor",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflr-5e-items",
+      "label": "AFLR 5e Items",
+      "path": "packs/aflr-5e-items",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflr-5e-actors",
+      "label": "AFLR 5e Actors",
+      "path": "packs/aflr-5e-actors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Lewd - Pathfinder 2e",
+      "sorting": "m",
+      "color": "#8a1538",
+      "packs": [
+        "aflp-lewd-items",
+        "aflp-lewd-actors",
+        "aflp-lewd-journals",
+        "aflp-lewd-macros"
+      ]
+    },
+    {
+      "name": "Lewd - Daggerheart",
+      "sorting": "m",
+      "color": "#3a1d6e",
+      "packs": [
+        "aflr-dh-items",
+        "aflr-dh-actors"
+      ]
+    },
+    {
+      "name": "Lewd - D&D 5e",
+      "sorting": "m",
+      "color": "#1d4e6e",
+      "packs": [
+        "aflr-5e-items",
+        "aflr-5e-actors"
+      ]
+    }
+  ]
+}
